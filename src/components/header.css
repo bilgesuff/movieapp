@@ -1,0 +1,16 @@
+.hed{
+    text-align: center;
+    display: flex;
+    gap: 20px;
+
+}
+.icon{
+    font-size: 70px;
+    text-align: center;
+}
+
+.header{
+    color: azure;
+    text-align: center;
+    text-shadow: 1cap;
+}
